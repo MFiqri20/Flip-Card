@@ -1,5 +1,8 @@
+// import FlipCard from "~/welcome/flip-card";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { useState } from "react";
+import FlipCard from "~/welcome/coba";
+import FlipCardDemoShuffel from "~/welcome/flip-card";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,5 +12,13 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  const [isFlipped, setIsFlipped] = useState(false);
+  
+
+
+  return (
+    <main className="font-display">
+    <FlipCardDemoShuffel/>
+    </main>
+  );
 }
